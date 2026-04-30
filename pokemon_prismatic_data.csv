@@ -1,0 +1,468 @@
+id,name,ungraded_price,grade9_price,grade10_price
+1,Exeggcute #1,$1.91,$12.00,$42.53
+2,Exeggcute [Master Ball] #1,$3.58,$10.12,$41.00
+3,Exeggcute [Poke Ball] #1,$1.96,$6.33,$21.50
+4,Exeggcute [Reverse] #1,$1.45,$11.99,$36.73
+5,Exeggutor #2,$1.45,$11.73,$35.84
+6,Exeggutor [Master Ball] #2,$12.95,$12.00,$66.71
+7,Exeggutor [Poke Ball] #2,$1.85,$1.25,$23.25
+8,Exeggutor [Reverse] #2,$1.88,$12.61,$38.82
+9,Pinsir #3,$1.00,$11.37,$34.63
+10,Pinsir [Master Ball] #3,$4.71,$11.72,$77.99
+11,Pinsir [Poke Ball] #3,$1.15,$7.25,$36.07
+12,Pinsir [Reverse] #3,$0.98,$11.94,$36.53
+13,Budew #4,$3.25,$14.43,$36.01
+14,Budew [Master Ball] #4,$9.00,$9.00,$36.99
+15,Budew [Poke Ball] #4,$3.02,$13.00,$22.50
+16,Budew [Reverse] #4,$1.89,$9.00,$19.99
+17,Leafeon #5,$1.51,$8.39,$26.17
+18,Leafeon [Master Ball] #5,$21.58,$24.26,$133.63
+19,Leafeon [Poke Ball] #5,$2.42,$10.74,$35.30
+20,Leafeon [Reverse] #5,$1.87,$11.10,$32.50
+21,Leafeon Ex [Prize Pack Series 7] #6,$50.00,,
+22,Leafeon Ex [Stamped] #6,$11.00,$22.00,$100.00
+23,Leafeon ex #6,$4.78,$17.50,$70.89
+24,Cottonee #7,$1.45,$12.01,$20.00
+25,Cottonee [Master Ball] #7,$3.38,$9.55,$29.33
+26,Cottonee [Poke Ball] #7,$2.30,$13.16,$16.00
+27,Cottonee [Reverse] #7,$1.33,$12.23,$37.51
+28,Whimsicott #8,$1.35,$17.00,$38.97
+29,Whimsicott [Master Ball] #8,$10.32,$13.00,$31.00
+30,Whimsicott [Poke Ball] #8,$2.15,$7.65,$42.76
+31,Whimsicott [Reverse] #8,$1.44,$11.91,$36.44
+32,Applin #9,$2.28,$4.00,$40.57
+33,Applin [Master Ball] #9,$4.00,$11.57,$56.50
+34,Applin [Poke Ball] #9,$1.55,$9.16,$33.24
+35,Applin [Reverse] #9,$1.43,$11.94,$36.54
+36,Dipplin #10,$1.70,$12.31,$37.79
+37,Dipplin [Master Ball] #10,$3.46,$8.68,$20.00
+38,Dipplin [Poke Ball] #10,$2.33,$3.35,$35.00
+39,Dipplin [Reverse] #10,$1.47,$11.98,$36.67
+40,Hydrapple ex #11,$1.58,$9.35,$18.59
+41,Teal Mask Ogerpon ex #12,$2.50,$9.00,$44.91
+42,Flareon #13,$1.30,$9.00,$31.12
+43,Flareon [Master Ball] #13,$20.27,$24.13,$119.99
+44,Flareon [Poke Ball] #13,$2.99,$12.00,$33.50
+45,Flareon [Reverse] #13,$1.33,$10.50,$36.99
+46,Flareon Ex [Prize Pack] #14,$40.89,,
+47,Flareon ex #14,$6.00,$16.17,$74.46
+48,Flareon ex [Stamped] #14,$11.76,$21.78,$112.19
+49,Litleo #15,$1.42,$3.42,$39.99
+50,Litleo [Master Ball] #15,$3.01,$10.50,$30.00
+51,Litleo [Poke Ball] #15,$1.61,$12.50,$6.50
+52,Litleo [Reverse] #15,$1.21,$38.00,$11.66
+53,Pyroar #16,$2.60,$42.04,$13.58
+54,Pyroar [Master Ball] #16,$3.00,$46.00,$9.93
+55,Pyroar [Poke Ball] #16,$1.62,$42.57,$8.25
+56,Pyroar [Reverse] #16,$1.41,$36.53,$11.94
+57,Hearthflame Mask Ogerpon ex #17,$1.94,$40.00,$11.50
+58,Slowpoke #18,$1.73,$38.03,$12.37
+59,Slowpoke [Master Ball] #18,$4.18,$67.50,$14.27
+60,Slowpoke [Poke Ball] #18,$1.70,$23.22,$9.95
+61,Slowpoke [Reverse] #18,$1.85,$38.58,$12.54
+62,Slowking #19,$1.42,$40.35,$9.80
+63,Slowking [Master Ball] #19,$4.00,$75.00,$14.14
+64,Slowking [Poke Ball] #19,$1.99,$11.35,$9.00
+65,Slowking [Reverse] #19,$1.50,$49.99,$12.06
+66,Goldeen #20,$1.60,$36.63,$11.96
+67,Goldeen [Master Ball] #20,$3.77,$34.31,$9.57
+68,Goldeen [Poke Ball] #20,$1.75,$20.00,$12.58
+69,Goldeen [Reverse] #20,$1.74,$15.00,$12.39
+70,Seaking #21,$1.75,$38.40,$12.48
+71,Seaking [Master Ball] #21,$3.99,$29.99,$7.50
+72,Seaking [Poke Ball] #21,$2.02,$19.99,$10.56
+73,Seaking [Reverse] #21,$1.40,$36.49,$11.92
+74,Vaporeon #22,$1.75,$27.47,$10.27
+75,Vaporeon [Master Ball] #22,$19.81,$284.75,$24.25
+76,Vaporeon [Poke Ball] #22,$2.49,$190.99,$9.50
+77,Vaporeon [Reverse] #22,$1.34,$38.66,$12.00
+78,Vaporeon Ex [Prize Pack] #23,N/A,N/A,N/A
+79,Vaporeon ex #23,$3.08,$41.00,$18.15
+80,Vaporeon ex [Stamped] #23,$12.82,$107.51,$19.27
+81,Suicune #24,$1.00,$17.50,$11.37
+82,Suicune [Master Ball] #24,$13.99,$93.06,$19.99
+83,Suicune [Poke Ball] #24,$2.19,$34.83,$8.50
+84,Suicune [Reverse] #24,$1.63,$38.40,$7.05
+85,Glaceon #25,$1.34,$33.00,$11.49
+86,Glaceon [Master Ball] #25,$22.23,$248.44,$24.00
+87,Glaceon [Poke Ball] #25,$1.64,$47.50,$9.27
+88,Glaceon [Reverse] #25,$1.32,$38.00,$7.00
+89,Glaceon EX [Holiday Calendar] #26,$6.75,N/A,N/A
+90,Glaceon Ex [Prize Pack Series 7] #26,$44.99,N/A,N/A
+91,Glaceon ex #26,$3.81,$58.67,$15.63
+92,Glaceon ex [Stamped] #26,$8.99,$101.10,$16.09
+93,Wellspring Mask Ogerpon ex #27,$1.59,$26.24,$9.00
+94,Pikachu ex #28,$3.76,$63.68,$13.50
+95,Jolteon #29,$1.48,$39.99,$10.50
+96,Jolteon [Master Ball] #29,$22.46,$118.50,$22.71
+97,Jolteon [Poke Ball] #29,$3.23,$44.00,$10.50
+98,Jolteon [Reverse] #29,$1.40,$34.78,$9.50
+99,Jolteon ex #30,$4.38,$78.00,$20.58
+100,Jolteon ex [Stamped] #30,$9.00,$95.00,$19.99
+101,Iron Hands ex #31,$2.98,$20.50,$9.67
+102,Iron Thorns Ex #32,$1.87,$25.25,$9.20
+103,Espeon #33,$1.71,$36.99,$9.15
+104,Espeon [Master Ball] #33,$26.91,$225.00,$21.01
+105,Espeon [Poke Ball] #33,$2.48,$36.86,$10.16
+106,Espeon [Reverse] #33,$1.43,$32.23,$6.50
+107,Espeon Ex [Prize Pack] #34,N/A,N/A,N/A
+108,Espeon ex #34,$3.97,$76.01,$16.72
+109,Espeon ex [Stamped] #34,$11.15,$88.95,$19.00
+110,Duskull #35,$1.34,$36.25,$11.86
+111,Duskull [Master Ball] #35,$3.56,$41.00,$10.00
+112,Duskull [Poke Ball] #35,$1.28,$19.52,$8.44
+113,Duskull [Reverse] #35,$2.30,$40.67,$13.16
+114,Dusclops #36,$1.32,$36.25,$11.86
+115,Dusclops [Master Ball] #36,$4.09,$41.77,$12.00
+116,Dusclops [Poke Ball] #36,$2.53,$41.73,$13.47
+117,Dusclops [Reverse] #36,$1.63,$37.57,$12.24
+118,Dusknoir #37,$1.49,$36.91,$12.04
+119,Dusknoir [Master Ball] #37,$13.04,$22.50,$10.50
+120,Dusknoir [Poke Ball] #37,$1.99,$15.50,$8.58
+121,Dusknoir [Reverse] #37,$1.49,$37.50,$12.23
+122,Spritzee #38,$1.32,$36.11,$11.82
+123,Spritzee [Master Ball] #38,$2.00,$34.00,$10.47
+124,Spritzee [Poke Ball] #38,$1.79,$38.30,$7.00
+125,Spritzee [Reverse] #38,$1.49,$36.91,$12.05
+126,Aromatisse #39,$2.00,$39.15,$12.00
+127,Aromatisse [Master Ball] #39,$7.07,$40.00,$8.25
+128,Aromatisse [Poke Ball] #39,$1.89,$15.00,$12.60
+129,Aromatisse [Reverse] #39,$1.50,$36.95,$12.06
+130,Sylveon #40,$1.33,$41.00,$11.67
+131,Sylveon [Master Ball] #40,$26.49,$165.18,$28.88
+132,Sylveon [Poke Ball] #40,$1.85,$39.50,$12.00
+133,Sylveon [Pokemon Day 2025] #40,$10.99,$72.28,$17.76
+134,Sylveon [Reverse] #40,$1.50,$28.09,$9.01
+135,Sylveon ex #41,$3.44,$79.76,$17.19
+136,Sylveon ex [Stamped] #41,$12.79,$89.01,$23.00
+137,Scream Tail #42,$1.15,$22.50,$10.09
+138,Scream Tail [Master Ball] #42,$9.27,$26.00,$9.99
+139,Scream Tail [Poke Ball] #42,$2.16,$44.40,$8.51
+140,Scream Tail [Reverse] #42,$1.94,$38.99,$12.67
+141,Flutter Mane #43,$1.42,$10.00,$9.00
+142,Flutter Mane [Master Ball] #43,$9.37,$47.00,$8.50
+143,Flutter Mane [Poke Ball] #43,$1.57,$12.50,$7.50
+144,Flutter Mane [Reverse] #43,$1.58,$29.00,$12.17
+145,Munkidori #44,$1.50,$38.57,$12.54
+146,Munkidori [Master Ball] #44,$11.75,$84.40,$16.00
+147,Munkidori [Poke Ball] #44,$2.99,$46.33,$8.50
+148,Munkidori [Reverse] #44,$2.09,$40.14,$13.01
+149,Fezandipiti #45,$1.34,$41.77,$8.10
+150,Fezandipiti [Master Ball] #45,$7.97,$30.00,$8.60
+151,Fezandipiti [Poke Ball] #45,$1.70,$34.45,$2.89
+152,Fezandipiti [Reverse] #45,$1.82,$38.11,$12.40
+153,Iron Boulder #46,$1.30,$20.50,$8.50
+154,Iron Boulder [Master Ball] #46,$7.75,$59.96,$10.00
+155,Iron Boulder [Poke Ball] #46,$1.99,$39.24,$9.25
+156,Iron Boulder [Reverse] #46,$1.55,$39.99,$12.53
+157,Larvitar #47,$1.19,$132.50,$11.64
+158,Larvitar [Master Ball] #47,$4.63,$67.47,$11.50
+159,Larvitar [Poke Ball] #47,$1.74,$36.95,$12.06
+160,Larvitar [Reverse] #47,$1.75,$38.11,$12.40
+161,Pupitar #48,$1.83,$38.68,$12.57
+162,Pupitar [Master Ball] #48,$8.30,$37.00,$10.00
+163,Pupitar [Poke Ball] #48,$1.59,$17.50,$7.59
+164,Pupitar [Reverse] #48,$1.94,$38.99,$12.66
+165,Groudon #49,$1.25,$35.79,$5.77
+166,Groudon [Master Ball] #49,$11.99,$74.00,$13.63
+167,Groudon [Poke Ball] #49,$1.62,$36.52,$11.18
+168,Groudon [Reverse] #49,$1.41,$36.82,$8.50
+169,Riolu #50,$1.22,$36.16,$11.83
+170,Riolu [Master Ball] #50,$11.45,$62.82,$12.00
+171,Riolu [Poke Ball] #50,$1.89,$45.00,$12.00
+172,Riolu [Reverse] #50,$1.54,$36.90,$7.50
+173,Lucario [Stamped] #51,$4.99,N/A,N/A
+174,Lucario ex #51,$2.45,$55.45,$10.50
+175,Hippopotas #52,$1.99,$22.00,$7.00
+176,Hippopotas [Master Ball] #52,$2.80,$29.61,$9.00
+177,Hippopotas [Poke Ball] #52,$1.94,$43.90,$8.50
+178,Hippopotas [Reverse] #52,$1.37,$36.77,$12.01
+179,Hippowdon #53,$1.28,$35.93,$11.76
+180,Hippowdon [Master Ball] #53,$7.01,$46.00,$9.99
+181,Hippowdon [Poke Ball] #53,$1.65,$75.00,$12.27
+182,Hippowdon [Reverse] #53,$1.34,$36.30,$11.87
+183,Bloodmoon Ursaluna #54,$1.19,$34.50,$9.31
+184,Bloodmoon Ursaluna [Master Ball] #54,$7.64,$45.00,$8.25
+185,Bloodmoon Ursaluna [Poke Ball] #54,$2.02,$16.00,$13.45
+186,Bloodmoon Ursaluna [Reverse] #54,$1.45,$36.72,$11.99
+187,Great Tusk #55,$2.00,$39.29,$11.00
+188,Great Tusk [Master Ball] #55,$8.79,$28.00,$9.01
+189,Great Tusk [Poke Ball] #55,$1.69,$9.30,$7.50
+190,Great Tusk [Reverse] #55,$1.73,$38.02,$12.38
+191,Sandy Shocks ex #56,$1.56,$22.50,$10.00
+192,Okidogi #57,$1.42,$36.48,$11.92
+193,Okidogi [Master Ball] #57,$10.07,$126.25,$10.59
+194,Okidogi [Poke Ball] #57,$1.81,$38.39,$6.50
+195,Okidogi [Reverse] #57,$1.46,$36.86,$12.03
+196,Cornerstone Mask Ogerpon ex #58,$1.99,$44.76,$9.00
+197,Umbreon #59,$1.67,$34.86,$12.67
+198,Umbreon [Master Ball] #59,$73.50,$406.00,$70.50
+199,Umbreon [Poke Ball] #59,$4.13,$45.00,$13.93
+200,Umbreon [Reverse] #59,$0.99,$36.16,$8.38
+201,Umbreon Ex [Prize Pack] #60,$90.23,N/A,N/A
+202,Umbreon ex #60,$4.93,$50.00,$23.54
+203,Umbreon ex [Stamped] #60,$30.50,$174.99,$35.60
+204,Sneasel #61,$1.84,$38.52,$12.53
+205,Sneasel [Master Ball] #61,$4.00,$35.00,$7.61
+206,Sneasel [Poke Ball] #61,$1.62,$31.56,$4.72
+207,Sneasel [Reverse] #61,$1.35,$36.26,$11.85
+208,Houndour #62,$1.44,$36.73,$11.99
+209,Houndour [Master Ball] #62,$3.93,$31.00,$10.13
+210,Houndour [Poke Ball] #62,$2.00,$32.75,$9.50
+211,Houndour [Reverse] #62,$0.51,$37.69,$12.28
+212,Houndoom #63,$1.45,$36.71,$11.99
+213,Houndoom [Master Ball] #63,$14.41,$90.00,$14.77
+214,Houndoom [Poke Ball] #63,$2.00,$38.46,$12.00
+215,Houndoom [Reverse] #63,$1.87,$38.00,$12.41
+216,Tyranitar [Stamped] #64,$10.72,N/A,N/A
+217,Tyranitar ex #64,$1.85,$51.00,$17.25
+218,Roaring Moon #65,$1.26,$41.69,$9.00
+219,Roaring Moon [Master Ball] #65,$14.20,$134.97,$10.44
+220,Roaring Moon [Poke Ball] #65,$2.19,$21.18,$9.65
+221,Roaring Moon [Reverse] #65,$1.55,$45.25,$19.92
+222,Bronzor #66,$1.08,$35.00,$11.48
+223,Bronzor [Master Ball] #66,$3.37,$35.00,$11.53
+224,Bronzor [Poke Ball] #66,$1.98,$39.19,$6.50
+225,Bronzor [Reverse] #66,$1.43,$38.00,$12.21
+226,Bronzong #67,$1.16,$29.44,$11.59
+227,Bronzong [Master Ball] #67,$6.63,$25.75,$11.59
+228,Bronzong [Poke Ball] #67,$2.18,$40.12,$0.99
+229,Bronzong [Reverse] #67,$1.31,$37.32,$12.17
+230,Heatran #68,$1.25,$35.80,$4.14
+231,Heatran [Master Ball] #68,$4.17,$27.00,$8.95
+232,Heatran [Poke Ball] #68,$1.88,$40.25,$8.00
+233,Heatran [Reverse] #68,$1.95,$39.05,$12.67
+234,Duraludon #69,$1.62,$33.00,$8.50
+235,Duraludon [Master Ball] #69,$6.01,$22.50,$9.46
+236,Duraludon [Poke Ball] #69,$1.93,$38.94,$0.99
+237,Duraludon [Reverse] #69,$1.87,$22.08,$12.47
+238,Archaludon #70,$2.19,$40.16,$13.01
+239,Archaludon [Master Ball] #70,$6.64,$32.49,$8.55
+240,Archaludon [Poke Ball] #70,$1.73,$38.58,$9.99
+241,Archaludon [Reverse] #70,$1.01,$36.57,$11.95
+242,Dreepy #71,$1.90,$38.80,$9.67
+243,Dreepy [Master Ball] #71,$6.38,$36.00,$7.17
+244,Dreepy [Poke Ball] #71,$2.27,$47.45,$10.00
+245,Dreepy [Reverse] #71,$1.48,$38.00,$9.50
+246,Drakloak #72,$1.91,$27.50,$12.75
+247,Drakloak [Master Ball] #72,$5.72,$36.30,$9.55
+248,Drakloak [Poke Ball] #72,$1.98,$20.50,$15.25
+249,Drakloak [Reverse] #72,$1.65,$26.25,$12.27
+250,Dragapult ex #73,$2.69,$29.00,$11.50
+251,Eevee #74,$2.13,$39.98,$9.57
+252,Eevee [Master Ball] #74,$12.23,$119.00,$17.00
+253,Eevee [Poke Ball] #74,$2.25,$36.99,$10.14
+254,Eevee [Pokemon Day] #74,$4.00,$60.56,$13.66
+255,Eevee [Reverse] #74,$1.90,$29.30,$8.15
+256,Eevee Ex [Stamped] #75,$14.99,$92.80,$44.00
+257,Eevee ex #75,$6.47,$70.57,$21.43
+258,Snorlax ex #76,$2.49,$55.87,$12.90
+259,Hoothoot #77,$1.86,$26.50,$12.57
+260,Hoothoot [Master Ball] #77,$3.63,$39.00,$9.16
+261,Hoothoot [Poke Ball] #77,$2.28,$18.50,$6.64
+262,Hoothoot [Reverse] #77,$1.20,$39.99,$11.81
+263,Noctowl #78,$1.03,$40.00,$11.73
+264,Noctowl [Master Ball] #78,$10.84,$63.80,$18.00
+265,Noctowl [Poke Ball] #78,$1.34,$15.05,$6.01
+266,Noctowl [Reverse] #78,$1.90,$30.44,$12.61
+267,Dunsparce #79,$1.34,$26.00,$4.31
+268,Dunsparce [Master Ball] #79,$3.41,$45.67,$7.50
+269,Dunsparce [Poke Ball] #79,$2.25,$39.07,$12.70
+270,Dunsparce [Reverse] #79,$1.42,$38.00,$12.24
+271,Dudunsparce #80,$1.32,$26.00,$13.00
+272,Dudunsparce [Master Ball] #80,$11.61,$46.25,$14.50
+273,Dudunsparce [Poke Ball] #80,$2.28,$20.50,$12.88
+274,Dudunsparce [Reverse] #80,$1.38,$36.40,$11.00
+275,Miltank #81,$1.34,$35.76,$11.70
+276,Miltank [Master Ball] #81,$3.00,$52.94,$8.50
+277,Miltank [Poke Ball] #81,$1.94,$30.25,$7.75
+278,Miltank [Reverse] #81,$1.25,$37.60,$12.25
+279,Lugia ex #82,$2.53,$54.00,$15.64
+280,Buneary #83,$1.38,$34.68,$11.39
+281,Buneary [Master Ball] #83,$3.00,$52.35,$10.00
+282,Buneary [Poke Ball] #83,$1.88,$44.99,$8.10
+283,Buneary [Reverse] #83,$1.48,$36.87,$12.03
+284,Lopunny #84,$0.99,$34.59,$11.36
+285,Lopunny [Master Ball] #84,$8.50,$32.78,$7.50
+286,Lopunny [Poke Ball] #84,$1.86,$39.97,$5.60
+287,Lopunny [Reverse] #84,$1.17,$34.91,$11.46
+288,Fan Rotom #85,$1.25,$35.61,$11.66
+289,Fan Rotom [Master Ball] #85,$4.66,$40.48,$11.00
+290,Fan Rotom [Poke Ball] #85,$1.84,$13.89,$8.48
+291,Fan Rotom [Reverse] #85,$1.60,$38.57,$12.54
+292,Regigigas #86,$1.89,$59.00,$11.03
+293,Regigigas [Master Ball] #86,$3.44,$42.18,$9.50
+294,Regigigas [Poke Ball] #86,$2.05,$31.68,$8.68
+295,Regigigas [Reverse] #86,$1.76,$25.00,$12.42
+296,Shaymin #87,$1.50,$36.96,$12.06
+297,Shaymin [Master Ball] #87,$8.44,$55.88,$11.24
+298,Shaymin [Poke Ball] #87,$1.99,$47.98,$7.00
+299,Shaymin [Reverse] #87,$1.54,$45.41,$10.00
+300,Furfrou #88,$1.55,$37.23,$12.14
+301,Furfrou [Master Ball] #88,$7.00,$58.05,$9.99
+302,Furfrou [Poke Ball] #88,$1.67,$27.00,$12.32
+303,Furfrou [Reverse] #88,$1.60,$37.43,$12.19
+304,Hawlucha #89,$1.69,$37.83,$12.32
+305,Hawlucha [Master Ball] #89,$2.99,$74.95,$12.85
+306,Hawlucha [Poke Ball] #89,$1.74,$8.50,$7.50
+307,Hawlucha [Reverse] #89,$1.34,$38.00,$11.94
+308,Noibat #90,$1.32,$36.11,$11.82
+309,Noibat [Master Ball] #90,$3.10,$58.48,$7.83
+310,Noibat [Poke Ball] #90,$1.83,$39.98,$6.35
+311,Noibat [Reverse] #90,$1.53,$37.08,$12.10
+312,Noivern ex #91,$1.71,$37.92,$10.00
+313,Terapagos ex #92,$1.88,$26.00,$12.33
+314,Amarys #93,$1.00,$34.64,$11.37
+315,Amarys [Poke Ball] #93,$1.75,$48.04,$11.25
+316,Amarys [Reverse] #93,$1.93,$38.89,$12.64
+317,Area Zero Underdepths #94,$1.15,$35.33,$9.99
+318,Area Zero Underdepths [Poke Ball] #94,$1.49,$16.49,$4.76
+319,Area Zero Underdepths [Reverse] #94,$1.36,N/A,N/A
+320,Binding Mochi #95,$1.34,$36.22,$11.84
+321,Binding Mochi [Poke Ball] #95,$1.76,$38.15,$12.42
+322,Binding Mochi [Reverse] #95,$1.55,$37.18,$12.13
+323,Black Belt's Training #96,$1.79,$38.00,$9.00
+324,Black Belt's Training [Poke Ball] #96,$2.00,$39.51,$12.81
+325,Black Belt's Training [Reverse] #96,$1.39,$36.67,$11.98
+326,Black Belt's Training #97,$1.41,$36.54,$15.00
+327,Black Belt's Training [Poke Ball] #97,$2.06,$20.50,$5.27
+328,Black Belt's Training [Reverse] #97,$1.69,$37.83,$12.32
+329,Black Belt's Training #98,$1.70,$38.15,$12.61
+330,Black Belt's Training [Poke Ball] #98,$2.14,$39.93,$12.94
+331,Black Belt's Training [Reverse] #98,$1.47,$36.82,$12.02
+332,Black Belt's Training #99,$1.99,$39.22,$6.50
+333,Black Belt's Training [Poke Ball] #99,$1.55,$37.84,$12.32
+334,Black Belt's Training [Reverse] #99,$1.50,$36.96,$12.06
+335,Briar #100,$1.59,$37.24,$12.14
+336,Briar [Poke Ball] #100,$1.87,N/A,$9.00
+337,Briar [Reverse] #100,$1.33,$36.16,$2.66
+338,Buddy-Buddy Poffin #101,$1.69,$39.47,$6.26
+339,Buddy-Buddy Poffin [Poke Ball] #101,$2.09,N/A,$11.50
+340,Buddy-Buddy Poffin [Reverse] #101,$1.72,$38.39,$13.79
+341,Bug Catching Set #102,$1.24,$35.75,$11.70
+342,Bug Catching Set [Poke Ball] #102,$1.75,$37.04,$1.25
+343,Bug Catching Set [Reverse] #102,$1.71,$37.94,$12.35
+344,Carmine #103,$1.65,$37.61,$12.25
+345,Carmine [Poke Ball] #103,$1.86,$11.50,$7.50
+346,Carmine [Reverse] #103,$1.34,$36.22,$11.84
+347,Ciphermaniac's Codebreaking #104,$1.25,$35.79,$9.99
+348,Ciphermaniac's Codebreaking [Poke Ball] #104,$2.10,$39.74,$12.88
+349,Ciphermaniac's Codebreaking [Reverse] #104,$1.42,$36.59,$11.95
+350,Crispin #105,$2.70,$42.54,$13.70
+351,Crispin [Poke Ball] #105,$1.62,$36.58,$11.95
+352,Crispin [Reverse] #105,$1.73,$38.01,$12.38
+353,Earthen Vessel #106,$1.45,$36.90,$14.00
+354,Earthen Vessel [Poke Ball] #106,$2.00,$40.01,$12.97
+355,Earthen Vessel [Reverse] #106,$1.80,$38.36,$12.47
+356,Explorer's Guidance #107,$1.42,$36.63,$11.96
+357,Explorer's Guidance [Poke Ball] #107,$2.32,$40.76,$8.50
+358,Explorer's Guidance [Reverse] #107,$1.34,$36.22,$11.84
+359,Festival Grounds #108,$1.48,$36.86,$7.50
+360,Festival Grounds [Poke Ball] #108,$1.80,$38.35,$12.50
+361,Festival Grounds [Reverse] #108,$1.49,$36.87,$12.03
+362,Friends in Paldea #109,$1.67,$37.74,$15.00
+363,Friends in Paldea [Poke Ball] #109,$1.49,$36.90,$12.05
+364,Friends in Paldea [Reverse] #109,$1.69,$37.83,$12.32
+365,Glass Trumpet #110,$1.13,$39.99,$11.55
+366,Glass Trumpet [Poke Ball] #110,$1.94,$38.98,$12.67
+367,Glass Trumpet [Reverse] #110,$1.72,$37.96,$12.37
+368,Haban Berry #111,$1.30,$36.02,$11.79
+369,Haban Berry [Poke Ball] #111,$1.80,$37.73,$7.00
+370,Haban Berry [Reverse] #111,$1.49,$36.90,$12.05
+371,Janine's Secret Art #112,$1.37,$36.34,$13.49
+372,Janine's Secret Art [Poke Ball] #112,$1.72,$37.28,$7.88
+373,Janine's Secret Art [Reverse] #112,$1.57,$37.33,$12.17
+374,Kieran #113,$1.89,$38.76,$12.60
+375,Kieran [Poke Ball] #113,$1.59,$42.99,$8.50
+376,Kieran [Reverse] #113,$1.40,$36.81,$12.02
+377,Lacey #114,$1.62,$37.23,$12.14
+378,Lacey [Poke Ball] #114,$1.48,$88.42,$9.00
+379,Lacey [Reverse] #114,$1.46,$36.77,$9.36
+380,Larry's Skill #115,$1.90,$38.82,$12.61
+381,Larry's Skill [Poke Ball] #115,$1.99,$38.90,$12.64
+382,Larry's Skill [Reverse] #115,$1.82,$38.26,$12.44
+383,Max Rod #116,$2.28,$51.99,$11.74
+384,Maximum Belt #117,$2.08,$40.13,$6.26
+385,Ogre's Mask #118,$1.74,$38.08,$12.39
+386,Ogre's Mask [Poke Ball] #118,$1.80,$38.35,$10.50
+387,Ogre's Mask [Reverse] #118,$1.28,$35.89,$11.74
+388,Prime Catcher #119,$1.99,$38.74,$5.59
+389,Professor Sada's Vitality #120,$1.69,$37.83,$12.32
+390,Professor Sada's Vitality [Poke Ball] #120,$2.05,$39.69,$3.25
+391,Professor Sada's Vitality [Reverse] #120,$1.61,$27.00,$11.92
+392,Professor Turo's Scenario #121,$1.33,$36.17,$8.50
+393,Professor Turo's Scenario [Poke Ball] #121,$1.50,$36.96,$12.06
+394,Professor Turo's Scenario [Reverse] #121,$1.49,$36.91,$12.05
+395,Professor's Research: Professor Oak #122,$1.99,N/A,N/A
+396,Professor's Research: Professor Oak [Poke Ball] #122,$2.99,N/A,N/A
+397,Professor's Research: Professor Oak [Reverse] #122,$1.20,N/A,N/A
+398,Professor's Research: Professor Elm #123,$0.38,N/A,N/A
+399,Professor's Research: Professor Elm [Poke Ball] #123,$0.44,N/A,N/A
+400,Professor's Research: Professor Elm [Reverse] #123,$1.20,N/A,N/A
+401,Professor's Research: Professor Rowan #124,$0.38,N/A,N/A
+402,Professor's Research: Professor Rowan [Poke Ball] #124,$0.25,N/A,N/A
+403,Professor's Research: Professor Rowan [Reverse] #124,$1.48,$36.85,$12.04
+404,Professor's Research: Professor Sycamore #125,$1.12,N/A,N/A
+405,Professor's Research: Professor Sycamore [Poke Ball] #125,$0.25,N/A,N/A
+406,Professor's Research: Professor Sycamore [Reverse] #125,$0.99,N/A,N/A
+407,Rescue Board #126,$1.09,$34.96,$11.47
+408,Rescue Board [Poke Ball] #126,$1.69,$19.50,$4.00
+409,Rescue Board [Reverse] #126,$1.20,$35.61,$11.66
+410,Roto Stick #127,$1.49,$36.91,$12.05
+411,Roto Stick [Poke Ball] #127,$1.77,$38.25,$12.45
+412,Roto Stick [Reverse] #127,$1.42,$36.58,$11.95
+413,Scoop Up Cyclone #128,$1.39,$14.20,$10.52
+414,Sparkling Crystal #129,$1.39,$8.55,$7.72
+415,Techno Radar #130,$1.23,$35.70,$11.69
+416,Techno Radar [Poke Ball] #130,$1.76,$13.50,$12.42
+417,Techno Radar [Reverse] #130,$1.81,$38.39,$12.49
+418,Treasure Tracker #131,$1.72,$19.99,$7.00
+419,Amarys #132,$1.49,$33.91,$10.00
+420,Atticus #133,$1.49,$24.50,$8.75
+421,Atticus #134,$1.69,$32.00,$9.22
+422,Brassius #135,$1.92,$42.99,$10.00
+423,Eri #136,$2.25,$39.00,$13.27
+424,Friends in Paldea #137,$2.27,$36.50,$10.09
+425,Giacomo #138,$1.92,$27.60,$10.00
+426,Larry's Skill #139,$1.99,$36.64,$9.60
+427,Mela #140,$1.69,$32.46,$14.50
+428,Ortega #141,$1.69,$26.17,$14.00
+429,Raifort #142,$1.54,$35.00,$7.97
+430,Tyme #143,$1.42,$28.53,$11.12
+431,Leafeon ex #144,$220.00,$562.71,$228.38
+432,Teal Mask Ogerpon ex #145,$19.70,$100.00,$28.00
+433,Flareon ex #146,$162.95,$451.71,$157.95
+434,Ceruledge ex #147,$88.50,$276.93,$90.00
+435,Hearthflame Mask Ogerpon ex #148,$19.99,$87.00,$25.00
+436,Vaporeon ex #149,$169.96,$751.50,$180.03
+437,Glaceon ex #150,$168.25,$500.00,$162.32
+438,Palafin ex #151,$50.50,$192.21,$51.62
+439,Wellspring Mask Ogerpon ex #152,$16.83,$94.99,$18.59
+440,Jolteon ex #153,$145.24,$457.78,$162.50
+441,Iron Hands ex #154,$38.20,$143.99,$34.03
+442,Espeon ex #155,$191.51,$675.00,$208.38
+443,Sylveon ex #156,$307.07,$900.00,$300.00
+444,Iron Valiant ex #157,$45.09,$149.40,$44.03
+445,Iron Crown ex #158,$37.64,$113.28,$43.45
+446,Sandy Shocks ex #159,$28.00,$87.63,$28.41
+447,Cornerstone Mask Ogerpon ex #160,$18.74,$81.00,$20.78
+448,Umbreon ex #161,$870.95,"$2,875.50",$909.06
+449,Roaring Moon ex #162,$157.13,$691.14,$170.10
+450,Pecharunt ex #163,$28.89,$99.76,$24.56
+451,Gholdengo ex #164,$65.50,$242.50,$64.94
+452,Dragapult ex #165,$81.00,$207.79,$159.00
+453,Raging Bolt ex #166,$71.29,$222.50,$70.00
+454,Eevee ex #167,$109.71,$462.01,$108.68
+455,Bloodmoon Ursaluna ex #168,$74.20,$218.75,$89.00
+456,Terapagos ex #169,$33.91,$120.61,$56.00
+457,Amarys #170,$19.50,$61.00,$22.84
+458,Crispin #171,$25.75,$77.75,$33.00
+459,Drayton #172,$19.16,$117.45,$20.94
+460,Janine's Secret Art #173,$30.12,$123.31,$38.00
+461,Kieran #174,$22.96,$101.25,$24.45
+462,Lacey #175,$24.63,$108.27,$31.50
+463,Iron Leaves ex #176,$7.13,$66.88,$15.50
+464,Teal Mask Ogerpon ex #177,$8.10,$87.50,$15.00
+465,Walking Wake ex #178,$9.19,$113.50,$17.00
+466,Pikachu ex #179,$40.72,$325.00,$52.50
+467,Terapagos ex #180,$10.81,$84.70,$17.26
